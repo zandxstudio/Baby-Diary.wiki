@@ -3,6 +3,8 @@
 
 
 Last Updated: 5/13/2025
+
+
 Welcome to Baby Diary ("we," "us," or "our"). This Privacy Policy explains how we handle information in connection with your use of the Baby Diary mobile application (the "App").
 1. Information We Collect (and What We Don't)
 Data You Provide for the Diary: The primary function of Baby Diary is to allow you to record information about your baby. This data is stored locally on your device. If you choose to use features that sync or back up your data to your personal cloud storage (e.g., Google Drive), this data will be managed by you through your account with that third-party service, subject to their privacy policy and terms. We do not store your baby's diary entries on our own servers.
