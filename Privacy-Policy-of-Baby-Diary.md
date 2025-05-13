@@ -1,6 +1,4 @@
 
-# Privacy Policy for Baby Diary App
-
 
 Last Updated: 5/13/2025
 
