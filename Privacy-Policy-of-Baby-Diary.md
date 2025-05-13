@@ -35,4 +35,4 @@ You can often opt out of interest-based advertising on mobile applications by ch
 8. Changes to This Privacy Policy
 We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy within the App or on our website (if applicable) and updating the "Last Updated" date. You are advised to review this Privacy Policy periodically for any changes.
 9. Contact Us
-If you have any questions about this Privacy Policy, please contact us at: [Your Support Email Address]
+If you have any questions about this Privacy Policy, please contact us at: zandxstudio@gmail.com
