@@ -1,4 +1,5 @@
 Last Updated: 5/13/2025
+
 Please read these Terms of Use ("Terms," "Terms of Use") carefully before using the Baby Diary mobile application (the "App") operated by Z & X studio("us," "we," or "our").
 Your access to and use of the App is conditioned upon your acceptance of and compliance with these Terms. These Terms apply to all visitors, users, and others who wish to access or use the App. By accessing or using the App, you agree to be bound by these Terms. If you disagree with any part of the terms, then you do not have permission to access the App.
 1. Use of the App
